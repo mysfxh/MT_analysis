@@ -9,9 +9,9 @@ from pathlib import Path
 from mito_utils import DATA, OUT, find_program, read_fasta
 
 OUTGROUP = "Pelobates_cultripes_NC_008144"
-# The archived input requested 1,000,000. Both runs retained samples through 907,000.
-ARCHIVED_LAST_GENERATION = 907_000
-SAMPLE_FREQUENCY = 500
+# 
+ARCHIVED_LAST_GENERATION = 20000000
+SAMPLE_FREQUENCY = 1000
 BURN_IN = 0.25
 
 
